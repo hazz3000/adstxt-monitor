@@ -3106,6 +3106,22 @@
       "date": "2026-12-09 23:55 UTC",
       "status": "unchanged",
       "lines": 1563
+    },
+    {
+      "date": "2026-12-11 02:22 UTC",
+      "status": "changed",
+      "added": [
+        {
+          "line": "rubiconproject.com, 16940, DIRECT, 0bfd66d529a55807",
+          "section": "#Magnite"
+        },
+        {
+          "line": "Inventorypartnerdomain=xfinity.com",
+          "section": "#Evergreen"
+        }
+      ],
+      "removed": [],
+      "lines": 1566
     }
   ],
   "amc.com/app-ads.txt": [
@@ -6202,6 +6218,22 @@
       "date": "2026-12-09 23:55 UTC",
       "status": "unchanged",
       "lines": 1483
+    },
+    {
+      "date": "2026-12-11 02:22 UTC",
+      "status": "changed",
+      "added": [
+        {
+          "line": "rubiconproject.com, 16940, DIRECT, 0bfd66d529a55807",
+          "section": "#Magnite"
+        },
+        {
+          "line": "Inventorypartnerdomain=xfinity.com",
+          "section": "#Evergreen"
+        }
+      ],
+      "removed": [],
+      "lines": 1485
     }
   ],
   "bbca.com/ads.txt": [
@@ -9311,6 +9343,22 @@
       "date": "2026-12-09 23:55 UTC",
       "status": "unchanged",
       "lines": 1563
+    },
+    {
+      "date": "2026-12-11 02:22 UTC",
+      "status": "changed",
+      "added": [
+        {
+          "line": "rubiconproject.com, 16940, DIRECT, 0bfd66d529a55807",
+          "section": "#Magnite"
+        },
+        {
+          "line": "Inventorypartnerdomain=xfinity.com",
+          "section": "#Evergreen"
+        }
+      ],
+      "removed": [],
+      "lines": 1566
     }
   ],
   "bbca.com/app-ads.txt": [
@@ -12407,6 +12455,22 @@
       "date": "2026-12-09 23:55 UTC",
       "status": "unchanged",
       "lines": 1483
+    },
+    {
+      "date": "2026-12-11 02:22 UTC",
+      "status": "changed",
+      "added": [
+        {
+          "line": "rubiconproject.com, 16940, DIRECT, 0bfd66d529a55807",
+          "section": "#Magnite"
+        },
+        {
+          "line": "Inventorypartnerdomain=xfinity.com",
+          "section": "#Evergreen"
+        }
+      ],
+      "removed": [],
+      "lines": 1485
     }
   ],
   "ifc.com/ads.txt": [
@@ -15516,6 +15580,22 @@
       "date": "2026-12-09 23:55 UTC",
       "status": "unchanged",
       "lines": 1563
+    },
+    {
+      "date": "2026-12-11 02:22 UTC",
+      "status": "changed",
+      "added": [
+        {
+          "line": "rubiconproject.com, 16940, DIRECT, 0bfd66d529a55807",
+          "section": "#Magnite"
+        },
+        {
+          "line": "Inventorypartnerdomain=xfinity.com",
+          "section": "#Evergreen"
+        }
+      ],
+      "removed": [],
+      "lines": 1566
     }
   ],
   "ifc.com/app-ads.txt": [
@@ -18612,6 +18692,22 @@
       "date": "2026-12-09 23:55 UTC",
       "status": "unchanged",
       "lines": 1483
+    },
+    {
+      "date": "2026-12-11 02:22 UTC",
+      "status": "changed",
+      "added": [
+        {
+          "line": "rubiconproject.com, 16940, DIRECT, 0bfd66d529a55807",
+          "section": "#Magnite"
+        },
+        {
+          "line": "Inventorypartnerdomain=xfinity.com",
+          "section": "#Evergreen"
+        }
+      ],
+      "removed": [],
+      "lines": 1485
     }
   ],
   "sundancetv.com/ads.txt": [
@@ -21721,6 +21817,22 @@
       "date": "2026-12-09 23:55 UTC",
       "status": "unchanged",
       "lines": 1563
+    },
+    {
+      "date": "2026-12-11 02:22 UTC",
+      "status": "changed",
+      "added": [
+        {
+          "line": "rubiconproject.com, 16940, DIRECT, 0bfd66d529a55807",
+          "section": "#Magnite"
+        },
+        {
+          "line": "Inventorypartnerdomain=xfinity.com",
+          "section": "#Evergreen"
+        }
+      ],
+      "removed": [],
+      "lines": 1566
     }
   ],
   "sundancetv.com/app-ads.txt": [
@@ -25175,6 +25287,23 @@
         }
       ],
       "lines": 24
+    },
+    {
+      "date": "2026-12-11 02:22 UTC",
+      "status": "changed",
+      "added": [
+        {
+          "line": "}</script><script defer=\"defer\" src=\"/code/js/react-router.7acbcf9e7f9766f851ea.js\"></script><script defer=\"defer\" src=\"/code/js/moment.bbac2b455195e9c92091.js\"></script><script defer=\"defer\" src=\"/code/js/67392.d1932e50c932f6c5eb86.js\"></script><script defer=\"defer\" src=\"/code/js/63288.135a15c8fd4280a8fe91.js\"></script><script defer=\"defer\" src=\"/code/js/58941.7c87ec758f59da5b2dd0.js\"></script><script defer=\"defer\" src=\"/code/js/37093.de4464b53a0dab84111d.js\"></script><script defer=\"defer\" src=\"/code/js/21350.eb0ded8dfdfc290df432.js\"></script><script defer=\"defer\" src=\"/code/js/95894.6447946d46f03f21c131.js\"></script><script defer=\"defer\" src=\"/code/js/app.2e6149471a0a182dd0e0.js\"></script><link href=\"/style/css/58941.f371cd09a8ec0160a369.css\" rel=\"stylesheet\"><link href=\"/style/css/95894.46aafb71dd9ae7b3eec9.css\" rel=\"stylesheet\"><link href=\"/style/css/app.c9562581983d6fca93f2.css\" rel=\"stylesheet\"></head><body class=\"resident-background-color\"><!--[if lt IE 9]>",
+          "section": "(no section)"
+        }
+      ],
+      "removed": [
+        {
+          "line": "}</script><script defer=\"defer\" src=\"/code/js/react-router.7acbcf9e7f9766f851ea.js\"></script><script defer=\"defer\" src=\"/code/js/moment.bbac2b455195e9c92091.js\"></script><script defer=\"defer\" src=\"/code/js/67392.d1932e50c932f6c5eb86.js\"></script><script defer=\"defer\" src=\"/code/js/63288.135a15c8fd4280a8fe91.js\"></script><script defer=\"defer\" src=\"/code/js/58941.021ecbb408524d614a33.js\"></script><script defer=\"defer\" src=\"/code/js/37093.de4464b53a0dab84111d.js\"></script><script defer=\"defer\" src=\"/code/js/21350.c0c2c25a0dd56b06753d.js\"></script><script defer=\"defer\" src=\"/code/js/95894.9e3ce9dfa04f68df869f.js\"></script><script defer=\"defer\" src=\"/code/js/app.52939495d50d29c4c5fa.js\"></script><link href=\"/style/css/58941.f371cd09a8ec0160a369.css\" rel=\"stylesheet\"><link href=\"/style/css/95894.46aafb71dd9ae7b3eec9.css\" rel=\"stylesheet\"><link href=\"/style/css/app.c9562581983d6fca93f2.css\" rel=\"stylesheet\"></head><body class=\"resident-background-color\"><!--[if lt IE 9]>",
+          "section": "(no section)"
+        }
+      ],
+      "lines": 24
     }
   ],
   "wetv.com/ads.txt": [
@@ -28284,6 +28413,22 @@
       "date": "2026-12-09 23:55 UTC",
       "status": "unchanged",
       "lines": 1563
+    },
+    {
+      "date": "2026-12-11 02:22 UTC",
+      "status": "changed",
+      "added": [
+        {
+          "line": "rubiconproject.com, 16940, DIRECT, 0bfd66d529a55807",
+          "section": "#Magnite"
+        },
+        {
+          "line": "Inventorypartnerdomain=xfinity.com",
+          "section": "#Evergreen"
+        }
+      ],
+      "removed": [],
+      "lines": 1566
     }
   ],
   "wetv.com/app-ads.txt": [
@@ -31380,6 +31525,22 @@
       "date": "2026-12-09 23:55 UTC",
       "status": "unchanged",
       "lines": 1483
+    },
+    {
+      "date": "2026-12-11 02:22 UTC",
+      "status": "changed",
+      "added": [
+        {
+          "line": "rubiconproject.com, 16940, DIRECT, 0bfd66d529a55807",
+          "section": "#Magnite"
+        },
+        {
+          "line": "Inventorypartnerdomain=xfinity.com",
+          "section": "#Evergreen"
+        }
+      ],
+      "removed": [],
+      "lines": 1485
     }
   ]
 }
