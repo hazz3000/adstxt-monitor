@@ -3137,6 +3137,11 @@
       "date": "2026-12-14 00:36 UTC",
       "status": "unchanged",
       "lines": 1566
+    },
+    {
+      "date": "2026-12-15 06:14 UTC",
+      "status": "unchanged",
+      "lines": 1566
     }
   ],
   "amc.com/app-ads.txt": [
@@ -6262,6 +6267,11 @@
     },
     {
       "date": "2026-12-14 00:36 UTC",
+      "status": "unchanged",
+      "lines": 1485
+    },
+    {
+      "date": "2026-12-15 06:14 UTC",
       "status": "unchanged",
       "lines": 1485
     }
@@ -9404,6 +9414,11 @@
       "date": "2026-12-14 00:36 UTC",
       "status": "unchanged",
       "lines": 1566
+    },
+    {
+      "date": "2026-12-15 06:14 UTC",
+      "status": "unchanged",
+      "lines": 1566
     }
   ],
   "bbca.com/app-ads.txt": [
@@ -12529,6 +12544,11 @@
     },
     {
       "date": "2026-12-14 00:36 UTC",
+      "status": "unchanged",
+      "lines": 1485
+    },
+    {
+      "date": "2026-12-15 06:14 UTC",
       "status": "unchanged",
       "lines": 1485
     }
@@ -15671,6 +15691,11 @@
       "date": "2026-12-14 00:36 UTC",
       "status": "unchanged",
       "lines": 1566
+    },
+    {
+      "date": "2026-12-15 06:14 UTC",
+      "status": "unchanged",
+      "lines": 1566
     }
   ],
   "ifc.com/app-ads.txt": [
@@ -18796,6 +18821,11 @@
     },
     {
       "date": "2026-12-14 00:36 UTC",
+      "status": "unchanged",
+      "lines": 1485
+    },
+    {
+      "date": "2026-12-15 06:14 UTC",
       "status": "unchanged",
       "lines": 1485
     }
@@ -21936,6 +21966,11 @@
     },
     {
       "date": "2026-12-14 00:36 UTC",
+      "status": "unchanged",
+      "lines": 1566
+    },
+    {
+      "date": "2026-12-15 06:14 UTC",
       "status": "unchanged",
       "lines": 1566
     }
@@ -25444,6 +25479,23 @@
       "date": "2026-12-14 00:36 UTC",
       "status": "unchanged",
       "lines": 24
+    },
+    {
+      "date": "2026-12-15 06:14 UTC",
+      "status": "changed",
+      "added": [
+        {
+          "line": "}</script><script defer=\"defer\" src=\"/code/js/react-router.7acbcf9e7f9766f851ea.js\"></script><script defer=\"defer\" src=\"/code/js/moment.bbac2b455195e9c92091.js\"></script><script defer=\"defer\" src=\"/code/js/67392.d1932e50c932f6c5eb86.js\"></script><script defer=\"defer\" src=\"/code/js/63288.135a15c8fd4280a8fe91.js\"></script><script defer=\"defer\" src=\"/code/js/51499.107e4036b5fd4442f3e6.js\"></script><script defer=\"defer\" src=\"/code/js/37093.de4464b53a0dab84111d.js\"></script><script defer=\"defer\" src=\"/code/js/21350.29e57bf66a951daa547b.js\"></script><script defer=\"defer\" src=\"/code/js/95894.f940d1c4c917e51432c0.js\"></script><script defer=\"defer\" src=\"/code/js/app.e1ff9004bd7dff58455b.js\"></script><link href=\"/style/css/51499.f6d687ea4b8baad36fb7.css\" rel=\"stylesheet\"><link href=\"/style/css/95894.46aafb71dd9ae7b3eec9.css\" rel=\"stylesheet\"><link href=\"/style/css/app.7c965e56965d8e36c1d5.css\" rel=\"stylesheet\"></head><body class=\"resident-background-color\"><!--[if lt IE 9]>",
+          "section": "(no section)"
+        }
+      ],
+      "removed": [
+        {
+          "line": "}</script><script defer=\"defer\" src=\"/code/js/react-router.7acbcf9e7f9766f851ea.js\"></script><script defer=\"defer\" src=\"/code/js/moment.bbac2b455195e9c92091.js\"></script><script defer=\"defer\" src=\"/code/js/67392.d1932e50c932f6c5eb86.js\"></script><script defer=\"defer\" src=\"/code/js/63288.135a15c8fd4280a8fe91.js\"></script><script defer=\"defer\" src=\"/code/js/51499.107e4036b5fd4442f3e6.js\"></script><script defer=\"defer\" src=\"/code/js/37093.de4464b53a0dab84111d.js\"></script><script defer=\"defer\" src=\"/code/js/21350.29e57bf66a951daa547b.js\"></script><script defer=\"defer\" src=\"/code/js/95894.fb9e8d35dd8e4889b30d.js\"></script><script defer=\"defer\" src=\"/code/js/app.94cf5921430160affc49.js\"></script><link href=\"/style/css/51499.f6d687ea4b8baad36fb7.css\" rel=\"stylesheet\"><link href=\"/style/css/95894.46aafb71dd9ae7b3eec9.css\" rel=\"stylesheet\"><link href=\"/style/css/app.78c4b62aaf90c7d4e0d8.css\" rel=\"stylesheet\"></head><body class=\"resident-background-color\"><!--[if lt IE 9]>",
+          "section": "(no section)"
+        }
+      ],
+      "lines": 24
     }
   ],
   "wetv.com/ads.txt": [
@@ -28584,6 +28636,11 @@
       "date": "2026-12-14 00:36 UTC",
       "status": "unchanged",
       "lines": 1566
+    },
+    {
+      "date": "2026-12-15 06:14 UTC",
+      "status": "unchanged",
+      "lines": 1566
     }
   ],
   "wetv.com/app-ads.txt": [
@@ -31709,6 +31766,11 @@
     },
     {
       "date": "2026-12-14 00:36 UTC",
+      "status": "unchanged",
+      "lines": 1485
+    },
+    {
+      "date": "2026-12-15 06:14 UTC",
       "status": "unchanged",
       "lines": 1485
     }
