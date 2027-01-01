@@ -24,6 +24,7 @@
       "sportsnetla.com",
       "spectrumsportsnet.com",
       "cbs.com",
+      "aymsports.net",
       "vix.com",
       "wurl.com",
       "yahoo.com",
@@ -113,9 +114,20 @@
       "marqueebrands.com",
       "insight.tv",
       "thegermanemedia.com",
-      "c15.studio"
+      "c15.studio",
+      "adnetplus.tv",
+      "cnn.com",
+      "tntdrama.com",
+      "tbs.com",
+      "trutv.com",
+      "adultswim.com",
+      "discovery.com",
+      "travelchannel.com",
+      "tlc.com",
+      "travelchannel.com",
+      "tlc.com"
     ],
-    "checked_at": "2026-12-02 07:38 UTC"
+    "checked_at": "2027-01-01 17:58 UTC"
   },
   "https://help.philo.com/app-ads.txt": {
     "name": "Philo (help)",
@@ -138,6 +150,7 @@
       "go.tlc.com",
       "fremantle.com",
       "fuse.tv",
+      "nbc.com",
       "outsideonline.com",
       "pocket.watch",
       "ionic.tv",
@@ -155,7 +168,7 @@
       "samsungtvplus.com",
       "hartbeat.com"
     ],
-    "checked_at": "2026-12-02 07:38 UTC"
+    "checked_at": "2027-01-01 17:58 UTC"
   },
   "https://philo.com/app-ads.txt": {
     "name": "Philo",
@@ -178,6 +191,7 @@
       "go.tlc.com",
       "fremantle.com",
       "fuse.tv",
+      "nbc.com",
       "outsideonline.com",
       "pocket.watch",
       "ionic.tv",
@@ -195,7 +209,7 @@
       "samsungtvplus.com",
       "hartbeat.com"
     ],
-    "checked_at": "2026-12-02 07:38 UTC"
+    "checked_at": "2027-01-01 17:58 UTC"
   },
   "https://tvplus.adgrx.com/app-ads.txt": {
     "name": "AdGRX TV Plus",
@@ -375,6 +389,7 @@
       "highview.com",
       "tunein.com",
       "stingray.com",
+      "la7.it",
       "ad360.live",
       "latinxctv.com",
       "leadstory.com",
@@ -394,9 +409,15 @@
       "cjenm.com",
       "mman.kr",
       "lionsgate.com",
-      "indicue.com"
+      "indicue.com",
+      "nuba.io",
+      "amarintv.com",
+      "nostalgie.fr",
+      "nrj.fr",
+      "cheriefm.fr",
+      "nrjglobal.com"
     ],
-    "checked_at": "2026-12-02 07:38 UTC"
+    "checked_at": "2027-01-01 17:58 UTC"
   },
   "https://tablotv.com/app-ads.txt": {
     "name": "Tablo TV",
@@ -427,7 +448,7 @@
       "wurl.com",
       "elementaltv.io"
     ],
-    "checked_at": "2026-12-02 07:38 UTC"
+    "checked_at": "2027-01-01 17:58 UTC"
   },
   "https://charter.net/app-ads.txt": {
     "name": "Charter",
@@ -437,7 +458,7 @@
     "all_partners": [
       "spectrum.com"
     ],
-    "checked_at": "2026-12-02 07:38 UTC"
+    "checked_at": "2027-01-01 17:58 UTC"
   },
   "https://sling.com/app-ads.txt": {
     "name": "Sling",
@@ -445,6 +466,8 @@
     "ok": true,
     "has_amc": true,
     "all_partners": [
+      "ionic.tv",
+      "adnetplus.tv",
       "hgtv.com",
       "sciencechannel.com",
       "discovery.com",
@@ -533,7 +556,7 @@
       "scripps.com",
       "nbc.com"
     ],
-    "checked_at": "2026-12-02 07:38 UTC"
+    "checked_at": "2027-01-01 17:58 UTC"
   },
   "https://spectrum.net/app-ads.txt": {
     "name": "Spectrum",
@@ -543,7 +566,7 @@
     "all_partners": [
       "spectrum.com"
     ],
-    "checked_at": "2026-12-02 07:38 UTC"
+    "checked_at": "2027-01-01 17:58 UTC"
   },
   "https://adplatforms.paramount.com/app-ads.txt": {
     "name": "Paramount Ad Platform",
@@ -581,6 +604,7 @@
       "gravitasventures.com",
       "grittv.com",
       "gustotv.com",
+      "hbomax.com",
       "hcodemedia.com",
       "ifc.com",
       "investigationdiscovery.com",
@@ -651,7 +675,7 @@
       "voisetech.com",
       "xapads.com"
     ],
-    "checked_at": "2026-12-02 07:38 UTC"
+    "checked_at": "2027-01-01 17:58 UTC"
   },
   "https://www.xfinity.com/app-ads.txt": {
     "name": "Xfinity",
@@ -684,7 +708,7 @@
       "xumo.com",
       "roku.com"
     ],
-    "checked_at": "2026-12-02 07:38 UTC"
+    "checked_at": "2027-01-01 17:58 UTC"
   },
   "https://www.tcl.com/ads.txt": {
     "name": "TCL",
@@ -705,7 +729,6 @@
       "laff.com",
       "sbgi.net",
       "qwest.tv",
-      "distro.tv",
       "viznet.tv",
       "xite.com",
       "chili.com",
@@ -713,12 +736,10 @@
       "mman.kr",
       "amc.com",
       "wurl.com",
-      "tripleb.tv",
       "zee5.com",
       "cwtv.com",
       "blasttv.ph",
       "dfbplay.tv",
-      "grittv.com",
       "rakuten.tv",
       "runtime.tv",
       "my-cast.tv",
@@ -727,25 +748,20 @@
       "failarmy.tv",
       "amagi.com",
       "janson.com",
-      "viously.com",
       "scripps.com",
       "courttv.com",
       "wedotv.com",
       "gustotv.com",
-      "vidillion.com",
       "alright.watch",
       "mtrspt1.com",
       "tv9hindi.com",
       "its-newid.net",
       "thairath.co.th",
       "brintv.com.br",
-      "bold-win.com",
-      "nexostudios.it",
-      "rotanarms.net",
+      "amarintv.com",
       "ionplustv.com",
       "studiotf1.com",
       "watch.viu.com",
-      "bouncetv.com",
       "imagentv.com",
       "fremantle.com",
       "cineverse.com",
@@ -756,11 +772,7 @@
       "paramount.com",
       "foxweather.com",
       "ionmystery.com",
-      "space-mob.com",
-      "screenomic.com",
       "addigital.com.br",
-      "videoelephant.tv",
-      "grupoflow.media",
       "hcodemedia.com",
       "rmcbfm-ads.com",
       "iontelevision.com",
@@ -768,7 +780,6 @@
       "jovempan.com.br",
       "darkmattertv.com",
       "worldpokertour.tv",
-      "prismriotads.com",
       "tennischannel.com",
       "blueantmedia.com",
       "republicworld.com",
@@ -782,43 +793,31 @@
       "ondemandkorea.com",
       "spanglishmovies.com",
       "stormcastcinema.com",
-      "montreuxcomedy.com",
+      "80ssitcomflashback.tv",
       "offgridcreativecontent.com",
-      "nhra.tv",
       "crema.tv",
       "ducktv.tv",
-      "vevo.com",
       "zeptolab.tv",
       "smurfs.com",
       "ubisoft.com",
-      "adnetplus.tv",
       "foxlocal.com",
       "stingray.com",
       "foxnews.com",
-      "shgliving.com",
-      "docubay.com",
       "electricnow.tv",
       "estrellatv.com",
-      "shiftswim.com",
       "wildbrain.com",
       "motorvision.tv",
       "pmldigital.com",
       "tastemade.com",
       "afrolandtv.com",
       "pursuituptv.com",
-      "tvaztecalive.com",
-      "toongoggles.com",
-      "cookingpanda.com",
       "webedia-group.com",
       "kartoonchannel.com",
       "multimediosplay.com",
       "thegermanemedia.com",
-      "boredpandagroup.com",
-      "partytymestreaming.com",
-      "questarentertainment.com",
-      "video.blackgoldmediapartners.com"
+      "questarentertainment.com"
     ],
-    "checked_at": "2026-12-02 07:38 UTC"
+    "checked_at": "2027-01-01 17:58 UTC"
   },
   "https://www.sling.com/ads.txt": {
     "name": "Sling",
@@ -826,6 +825,8 @@
     "ok": true,
     "has_amc": true,
     "all_partners": [
+      "ionic.tv",
+      "adnetplus.tv",
       "hgtv.com",
       "sciencechannel.com",
       "discovery.com",
@@ -914,7 +915,7 @@
       "scripps.com",
       "nbc.com"
     ],
-    "checked_at": "2026-12-02 07:38 UTC"
+    "checked_at": "2027-01-01 17:58 UTC"
   },
   "https://plex.tv/ads.txt": {
     "name": "Plex",
@@ -1029,6 +1030,7 @@
       "paramount.com",
       "ondemandkorea.com",
       "roku.com",
+      "fox.com",
       "foxnews.com",
       "foxweather.com",
       "cindie.com",
@@ -1072,7 +1074,7 @@
       "lgchannels.com",
       "qwest.tv"
     ],
-    "checked_at": "2026-12-02 07:38 UTC"
+    "checked_at": "2027-01-01 17:58 UTC"
   },
   "https://ad.platform.vizio.com/ads.txt": {
     "name": "Vizio Ad Platform",
@@ -1192,7 +1194,7 @@
       "tripleb.tv",
       "racer.com"
     ],
-    "checked_at": "2026-12-02 07:38 UTC"
+    "checked_at": "2027-01-01 17:58 UTC"
   },
   "https://prd.pluto.tv/app-ads.txt": {
     "name": "Pluto TV",
@@ -1237,6 +1239,6 @@
       "wurl.com",
       "iontelevision.com"
     ],
-    "checked_at": "2026-12-02 07:38 UTC"
+    "checked_at": "2027-01-01 17:58 UTC"
   }
 }
